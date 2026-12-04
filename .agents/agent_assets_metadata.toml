@@ -1,0 +1,16 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "uwY379m0erneVYJYm9jhH"
+uri = "file://attached_assets/generated_videos/uk-scam-watch-promo.mp4"
+type = "video"
+title = "UK Scam Watch animated promo"
+description = "8-second 16:9 animation featuring scam-alert cards, search and filters, family sharing, and a protective help visual."
+logical_id = "26603349-0c28-4067-8de8-92eff6d294ab"
+content_hash = "sha256:752ffbff9d614e5c20824920e53c7ef80d31c99a7f22e09e22e24cf9f84d300c"
+size = 2415952
+mtime_ms = 1796393210022
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:ff13a4a6-c401-4531-aaa1-1b1b089536c6/26603349-0c28-4067-8de8-92eff6d294ab/f480bcb5-7e64-4df3-bec8-410e8740ecf7"
+storage_version_token = "1796393253011525"
+content_type = "video/mp4"
