@@ -15,7 +15,7 @@ export function Header({ meta }: HeaderProps) {
             <ShieldAlert size={26} strokeWidth={2.2} />
           </div>
           <div>
-            <h1 className="site-title">UK Scam Watch</h1>
+            <h1 className="site-title">Scam Watch AI</h1>
             <p className="site-subtitle">
               The latest scams going around the UK, explained in plain English so you can spot them and warn your family.
             </p>

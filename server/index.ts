@@ -45,6 +45,6 @@ if (isDirectRun) {
   const app = createApp();
 
   app.listen(port, host, () => {
-    console.log(`UK Scam Watch server listening on http://${host}:${port}`);
+    console.log(`Scam Watch AI server listening on http://${host}:${port}`);
   });
 }

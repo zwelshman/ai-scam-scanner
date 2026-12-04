@@ -1,4 +1,4 @@
-# UK Scam Watch
+# Scam Watch AI
 
 ## Run on Replit
 - Use Node.js 22 and the **Start application** workflow (`npm run dev`).

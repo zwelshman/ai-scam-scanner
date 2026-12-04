@@ -1,4 +1,4 @@
-# UK Scam Watch (`ai-scam-scanner`)
+# Scam Watch AI (`ai-scam-scanner`)
 
 A clean, plain-English UK scam-alert web app for everyday consumers and families. Powered by a single **Google Sheet**—no database, no login, and no admin panel required.
 
