@@ -17,7 +17,7 @@ export function Header({ meta }: HeaderProps) {
           <div>
             <h1 className="site-title">Scam Watch AI</h1>
             <p className="site-subtitle">
-              The latest scams going around the UK, explained in plain English so you can spot them and warn your family.
+              The latest scams going around the UK and possibly globally, explained in plain English so you can spot them.
             </p>
           </div>
         </div>
