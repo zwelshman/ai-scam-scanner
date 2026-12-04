@@ -14,3 +14,17 @@ mtime_ms = 1796393210022
 storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:ff13a4a6-c401-4531-aaa1-1b1b089536c6/26603349-0c28-4067-8de8-92eff6d294ab/f480bcb5-7e64-4df3-bec8-410e8740ecf7"
 storage_version_token = "1796393253011525"
 content_type = "video/mp4"
+
+[[outputs]]
+id = "Pna8UbSKTEsNk-Z1OGWwS"
+uri = "file://attached_assets/generated_images/scam-watch-ai-instagram-profile.png"
+type = "image"
+title = "Scam Watch AI — Instagram profile image"
+description = "Square navy, white and blue shield avatar with space for Instagram’s circular crop."
+logical_id = "4bec5948-c685-4856-868c-af92eb208643"
+content_hash = "sha256:056e1cb37a271a898cc53ca89ae791dd42b1bcb25aef39672c345b8a718fe254"
+size = 879282
+mtime_ms = 1796395453314
+storage_uri = "gcs://replit-rams-assets-worf/rams/assets/repl:ff13a4a6-c401-4531-aaa1-1b1b089536c6/4bec5948-c685-4856-868c-af92eb208643/020961f8-9abc-41a5-9268-84d32d418ef9"
+storage_version_token = "1796395463578783"
+content_type = "image/png"
