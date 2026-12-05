@@ -39,3 +39,16 @@ npm test
 npm run build
 npm start
 ```
+
+## Google Search Console sitemap
+
+The static sitemap lists the homepage only, because individual alerts do not have separate page URLs.
+
+1. **Publish these changes first.** Then open `https://scamwatchai.co.uk/sitemap.xml` on the live website and confirm it displays XML listing `https://scamwatchai.co.uk/`, not the app's homepage.
+2. In [Google Search Console](https://search.google.com/search-console/), select the property covering the published site: the Domain property `scamwatchai.co.uk` or the URL-prefix property `https://scamwatchai.co.uk/`. Do not select a Preview URL or a different domain.
+3. Open **Sitemaps**. If the field already shows the `https://scamwatchai.co.uk/` prefix, enter `sitemap.xml`. If a full URL is required, enter `https://scamwatchai.co.uk/sitemap.xml`.
+4. Click **Submit** and check the reported status.
+
+`https://scamwatchai.co.uk/robots.txt` allows crawling and advertises the sitemap. The Google ownership verification file remains at `/googlefecfe0a6c9042af5.html`; keep it in place.
+
+Submitting a sitemap helps Google discover pages but does not guarantee indexing or rankings.
